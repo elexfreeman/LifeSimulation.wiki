@@ -17,6 +17,7 @@ https://www.youtube.com/watch?v=r9CNKk6nFK8
   - https://github.com/elexfreeman/LifeSimulation/tree/002-clone-with-energy-accumulator
 - 003 - к 002 добавлена водоросли
   - https://github.com/elexfreeman/LifeSimulation/tree/003-make-plants
+  - https://www.youtube.com/watch?v=Gqdt_4X8Avc
 
 
 ## Будущие эксперименты
