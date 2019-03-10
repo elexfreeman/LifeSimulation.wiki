@@ -15,9 +15,11 @@ https://www.youtube.com/watch?v=r9CNKk6nFK8
 
 - 002 - организм с буфером энергии для клонирования
   - https://github.com/elexfreeman/LifeSimulation/tree/002-clone-with-energy-accumulator
+- 003 - к 002 добавлена водоросли
+  - https://github.com/elexfreeman/LifeSimulation/tree/003-make-plants
+
 
 ## Будущие эксперименты
-* организм растение
 * подключение мозгов к организму
 * подключение генетического алгоритма
 * фаза икринки
